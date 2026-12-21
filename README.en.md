@@ -3,13 +3,13 @@
 <h1>DSH Community Market · Chinese index</h1>
 <p><strong>A Chinese-language entry point for Plugins → Discover.</strong></p>
 <p><a href="README.md">简体中文</a> · <strong>English</strong></p>
-<p>format 1 · 597 plugins · 3,904 versions · 14 categories</p>
+<p>format 1 · 598 plugins · 3,914 versions · 14 categories</p>
 <p><a href="#features">Features</a> · <a href="#how-it-works">How it works</a> · <a href="#subscribe">Subscribe</a> · <a href="#sources">Sources</a> · <a href="#maintenance-and-validation">Maintenance</a></p>
 </div>
 
 ---
 
-A **third-party marketplace index, not a desktop plugin**. It aggregates, categorizes and localizes package metadata without hosting plugins, proxying downloads or performing installation. Counts describe the current [`index.json`](index.json) snapshot (1,131,934 bytes), not continuous live scanning. The old README's 9,138 versions/~2.2MB did not match this file and have been corrected.
+A **third-party marketplace index, not a desktop plugin**. It aggregates, categorizes and localizes package metadata without hosting plugins, proxying downloads or performing installation. Counts describe the current [`index.json`](index.json) snapshot (1,135,339 bytes), not continuous live scanning. The old README's 9,138 versions/~2.2MB did not match this file and have been corrected.
 
 ## Features
 

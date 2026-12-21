@@ -9,7 +9,7 @@
 
 ---
 
-A **third-party marketplace index, not a desktop plugin**. It aggregates, categorizes and localizes package metadata without hosting plugins, proxying downloads or performing installation. Counts describe the current [`index.json`](index.json) snapshot (1,135,339 bytes), not continuous live scanning. The old README's 9,138 versions/~2.2MB did not match this file and have been corrected.
+A **third-party marketplace index, not a desktop plugin**. It aggregates, categorizes and localizes package metadata without hosting plugins, proxying downloads or performing installation. Counts describe the current [`index.json`](index.json) snapshot (1,135,340 bytes), not continuous live scanning. The old README's 9,138 versions/~2.2MB did not match this file and have been corrected.
 
 ## Features
 

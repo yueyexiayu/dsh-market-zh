@@ -23025,6 +23025,17 @@
       "name": "dsh-edu-three-podium",
       "versions": [
         {
+          "version": "0.15.0",
+          "publishTimestamp": 1797820829,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0"
+          }
+        },
+        {
           "version": "0.14.0",
           "publishTimestamp": 1797669264,
           "source": {
@@ -23115,17 +23126,6 @@
         {
           "version": "0.5.2",
           "publishTimestamp": 1797258115,
-          "source": {
-            "type": "npm",
-            "registry": "https://registry.npmjs.org/"
-          },
-          "engines": {
-            "dsh": ">=0.2.0"
-          }
-        },
-        {
-          "version": "0.5.1",
-          "publishTimestamp": 1797257793,
           "source": {
             "type": "npm",
             "registry": "https://registry.npmjs.org/"

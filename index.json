@@ -23022,6 +23022,130 @@
       }
     },
     {
+      "name": "dsh-edu-three-podium",
+      "versions": [
+        {
+          "version": "0.16.0",
+          "publishTimestamp": 1797834162,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0"
+          }
+        },
+        {
+          "version": "0.15.0",
+          "publishTimestamp": 1797820829,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0"
+          }
+        },
+        {
+          "version": "0.14.0",
+          "publishTimestamp": 1797669264,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0"
+          }
+        },
+        {
+          "version": "0.13.0",
+          "publishTimestamp": 1797652686,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0"
+          }
+        },
+        {
+          "version": "0.12.0",
+          "publishTimestamp": 1797603827,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0"
+          }
+        },
+        {
+          "version": "0.11.0",
+          "publishTimestamp": 1797546508,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0"
+          }
+        },
+        {
+          "version": "0.10.0",
+          "publishTimestamp": 1797518250,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0"
+          }
+        },
+        {
+          "version": "0.9.0",
+          "publishTimestamp": 1797468376,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0"
+          }
+        },
+        {
+          "version": "0.7.0",
+          "publishTimestamp": 1797333951,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0"
+          }
+        },
+        {
+          "version": "0.6.0",
+          "publishTimestamp": 1797311812,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0"
+          }
+        }
+      ],
+      "description": "三尺讲台是教师的 DSH 备课工作台：课程骨架、教材正文、节点资料、课程文档、作业库、试卷库（AI 组卷与安排考试）、课程包（采用他人课程继续教学）、资料库、版本与备份迁移、按班级记录授课进度，数据为本地纯 JSON。",
+      "homepage": "https://github.com/58ossbar/dsh-edu-three-podium#readme",
+      "repository": {
+        "url": "https://github.com/58ossbar/dsh-edu-three-podium"
+      },
+      "author": "ossbar",
+      "metadata": {
+        "category": "backup-migrate"
+      }
+    },
+    {
       "name": "dsh-electro-lab",
       "versions": [
         {
